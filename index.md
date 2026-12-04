@@ -21,10 +21,10 @@ More recently, I have focused on the aspect of culture that is found in the laye
 ### Evaluation
 The faster model development and releases, the more important become evaluations. They represent our compass and proxies to real-world impact. It is incredibly important that we make sure to constantly evolve them, and maintain rigor and the will to look beyond a single score or ranking. I have written about this in two blogposts ([Elo ratings](https://cohere.com/blog/elo-ratings-beyond-arena-style-evaluations), [fair and comprehensive multilingual LLM evaluation practices](https://cohere.com/blog/towards-fair-and-comprehensive-multilingual-and-multicultural-llm-benchmarking)) in collaboration with AI Singapore, and in a recent COLM paper, where we [draw the connections between LLM and MT evaluations](https://arxiv.org/abs/2504.11829).
 
-⏳ Last updated: 20 Oct 2026. If there's no recent news below, it means I have been too busy with life and research.
+⏳ Last updated: 3 Dec 2026. If there's no recent news below, it means I have been too busy with life and research.
 
 ## News
-- **Upcoming Leave**: I will be on maternity leave starting soon (Nov/Dec 2026), back around September 2027. If you have exciting collaboration opportunities to discuss, I'll forward them to my team.
+- **Maternity Leave**: I am now on maternity leave until September 2027. If you have exciting collaboration opportunities to discuss, I'll forward them to my team.
 - **EMNLP**: I won't be attending EMNLP but you can find my collaborators presenting our joint work (most of the below listed) at the main conference and at ORACLE and MRL workshops.
 - **COLM**: Find me at the [GenAI4World workshop](https://sites.google.com/view/genai4world/), where I'll talk about going from multilingual to multicultural modeling, with a focus on data. We'll also be presenting the [Tiny Aya tech report](https://arxiv.org/pdf/2603.11510) as a poster in the main conference.
 - **Multilingual Reasoning**: New [preprint](https://arxiv.org/abs/2609.10445) on in-language reasoning for tiny, but massively multilingual model, led by our research scholar [Mehrnaz Mofakhami](https://mhrnz.github.io/). Check out [our blog](https://cohere.com/blog/building-multilingual-bridges) as well for a shorter summary. 
