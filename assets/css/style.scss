@@ -1,0 +1,16 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+/* Profile photo (site.logo) in the sidebar header */
+header img {
+  display: block;
+  width: 180px;
+  height: 180px;
+  max-width: 100%;
+  object-fit: cover;
+  object-position: 50% 40%;
+  border-radius: 50%;
+  margin: 0 0 20px;
+}
